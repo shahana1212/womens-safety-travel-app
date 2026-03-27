@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nourish Your Body</title>
+  <link rel="stylesheet" href="nourish.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <span class="icon">🥗</span>
+      <h1>Nourish Your Body</h1>
+      <p class="tagline">Your body needs proper fuel to stay strong.</p>
+      <p class="date" id="date"></p>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      <span class="progress-label" id="progressLabel">0 / 3 meals</span>
+    </div>
+
+    <ul class="meals" id="mealList">
+      <li class="meal-item" data-id="breakfast">
+        <button class="check-btn" aria-label="Mark breakfast as done">🌄</button>
+        <div class="meal-info">
+          <span class="meal-name">Breakfast</span>
+          <span class="meal-desc">Start your day with a balanced meal</span>
+        </div>
+        <span class="badge">Morning</span>
+      </li>
+      <li class="meal-item" data-id="lunch">
+        <button class="check-btn" aria-label="Mark lunch as done">☀️</button>
+        <div class="meal-info">
+          <span class="meal-name">Lunch</span>
+          <span class="meal-desc">Refuel with nutrients mid-day</span>
+        </div>
+        <span class="badge">Afternoon</span>
+      </li>
+      <li class="meal-item" data-id="dinner">
+        <button class="check-btn" aria-label="Mark dinner as done">🌙</button>
+        <div class="meal-info">
+          <span class="meal-name">Dinner</span>
+          <span class="meal-desc">End the day with wholesome food</span>
+        </div>
+        <span class="badge">Evening</span>
+      </li>
+    </ul>
+
+    <div class="tip-box" id="tipBox">
+      <span class="tip-icon">💡</span>
+      <p id="tipText"></p>
+    </div>
+
+    <div class="complete-msg" id="completeMsg">🎉 All meals done — your body thanks you!</div>
+
+    <button class="reset-btn" id="resetBtn">Reset for Today</button>
+  </div>
+
+  <script src="nourish.js"></script>
+</body>
+</html>

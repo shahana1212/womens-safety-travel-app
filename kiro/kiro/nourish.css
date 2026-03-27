@@ -1,0 +1,145 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #d4edda 0%, #a8e6cf 50%, #56ab2f 100%);
+  font-family: 'Segoe UI', sans-serif;
+  padding: 1rem;
+}
+
+.container {
+  background: #fff;
+  border-radius: 1.75rem;
+  padding: 2rem;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+}
+
+.header { text-align: center; margin-bottom: 1.5rem; }
+.icon { font-size: 2.75rem; }
+h1 { font-size: 1.5rem; color: #2e7d32; margin: 0.3rem 0 0.2rem; }
+.tagline { font-size: 0.85rem; color: #777; font-style: italic; margin-bottom: 0.25rem; }
+.date { font-size: 0.8rem; color: #aaa; }
+
+/* Progress */
+.progress-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+.progress-bar {
+  flex: 1;
+  height: 10px;
+  background: #e8f5e9;
+  border-radius: 99px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #56ab2f, #a8e063);
+  border-radius: 99px;
+  transition: width 0.4s ease;
+}
+.progress-label { font-size: 0.8rem; color: #888; white-space: nowrap; }
+
+/* Meals */
+.meals { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.25rem; }
+
+.meal-item {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: #f9fbe7;
+  border: 2px solid #e8f5e9;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.meal-item.done {
+  background: #e8f5e9;
+  border-color: #56ab2f;
+}
+
+.meal-item.done .meal-name {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.check-btn {
+  font-size: 1.75rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+  transition: transform 0.15s;
+}
+.check-btn:hover { transform: scale(1.2); }
+
+.meal-info { flex: 1; display: flex; flex-direction: column; }
+.meal-name { font-weight: 600; color: #333; font-size: 1rem; }
+.meal-desc { font-size: 0.78rem; color: #999; margin-top: 0.1rem; }
+
+.badge {
+  font-size: 0.7rem;
+  background: #e8f5e9;
+  color: #388e3c;
+  padding: 0.2rem 0.55rem;
+  border-radius: 99px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.meal-item.done .badge { background: #c8e6c9; }
+
+/* Tip */
+.tip-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  background: #fffde7;
+  border-left: 4px solid #fdd835;
+  border-radius: 0.75rem;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.85rem;
+  color: #555;
+  line-height: 1.5;
+}
+.tip-icon { font-size: 1rem; margin-top: 0.1rem; }
+
+/* Complete */
+.complete-msg {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2e7d32;
+  background: #e8f5e9;
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  display: none;
+}
+.complete-msg.visible { display: block; }
+
+/* Reset */
+.reset-btn {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.75rem;
+  background: #f0f0f0;
+  color: #888;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.reset-btn:hover { background: #e0e0e0; }

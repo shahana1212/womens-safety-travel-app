@@ -1,0 +1,169 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e3f2fd 0%, #90caf9 50%, #1565c0 100%);
+  font-family: 'Segoe UI', sans-serif;
+  padding: 1rem;
+}
+
+.container {
+  background: #fff;
+  border-radius: 1.75rem;
+  padding: 2rem;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.14);
+}
+
+.header { text-align: center; margin-bottom: 1.5rem; }
+.icon { font-size: 2.5rem; }
+h1 { font-size: 1.45rem; color: #1565c0; margin: 0.3rem 0 0.15rem; }
+.tagline { font-size: 0.82rem; color: #aaa; font-style: italic; }
+
+/* Progress */
+.progress-wrap { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem; }
+.progress-bar { flex: 1; height: 10px; background: #e3f2fd; border-radius: 99px; overflow: hidden; }
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #1565c0, #42a5f5);
+  border-radius: 99px;
+  transition: width 0.4s ease;
+}
+.progress-label { font-size: 0.8rem; color: #aaa; white-space: nowrap; }
+
+/* Steps */
+.steps { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.25rem; }
+
+.step-item {
+  border: 2px solid #e3f2fd;
+  border-radius: 1.1rem;
+  padding: 1rem;
+  background: #f5f9ff;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.step-item.done {
+  border-color: #66bb6a;
+  background: #f1f8e9;
+}
+
+.step-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.step-emoji { font-size: 1.5rem; line-height: 1.2; flex-shrink: 0; }
+
+.step-meta { flex: 1; }
+.step-name { font-weight: 700; color: #1a237e; font-size: 0.95rem; }
+.step-desc { font-size: 0.82rem; color: #666; margin-top: 0.25rem; line-height: 1.5; }
+
+.step-item.done .step-name { text-decoration: line-through; color: #aaa; }
+
+/* Tags / chips */
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.6rem; }
+.chip {
+  font-size: 0.72rem;
+  background: #e3f2fd;
+  color: #1565c0;
+  padding: 0.2rem 0.6rem;
+  border-radius: 99px;
+  font-weight: 600;
+}
+.step-item.done .chip { background: #e8f5e9; color: #388e3c; }
+
+/* Map buttons */
+.map-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+
+.map-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: 2rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+  background: #1565c0;
+  color: #fff;
+  transition: background 0.2s;
+  border: none;
+  cursor: pointer;
+}
+.map-btn:hover { background: #0d47a1; }
+.map-btn.secondary {
+  background: #e3f2fd;
+  color: #1565c0;
+  border: 1px solid #90caf9;
+}
+.map-btn.secondary:hover { background: #bbdefb; }
+
+/* Done toggle */
+.done-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-top: 0.75rem;
+}
+
+.check-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 2rem;
+  border: 2px solid #e0e0e0;
+  background: #fafafa;
+  color: #888;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.check-btn:hover { border-color: #66bb6a; color: #388e3c; }
+.step-item.done .check-btn {
+  background: #66bb6a;
+  border-color: #66bb6a;
+  color: #fff;
+}
+
+/* Complete */
+.complete-msg {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1565c0;
+  background: #e3f2fd;
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  display: none;
+}
+.complete-msg.visible { display: block; }
+
+.quote {
+  text-align: center;
+  font-size: 0.82rem;
+  color: #bbb;
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.reset-btn {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.75rem;
+  background: #f0f0f0;
+  color: #888;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.reset-btn:hover { background: #e0e0e0; }

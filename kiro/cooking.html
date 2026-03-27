@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Cooking Prompt</title>
+  <link rel="stylesheet" href="cooking.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <span class="icon">⏱️</span>
+      <h1>Daily Cooking Prompt</h1>
+      <p class="tagline">Calm. Focused. On time.</p>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      <span class="progress-label" id="progressLabel">Step 0 / 6</span>
+    </div>
+
+    <ul class="steps" id="stepList"></ul>
+
+    <div class="complete-msg" id="completeMsg">
+      🍽️ Well done! Food served fresh and warm.
+    </div>
+
+    <p class="quote">Cooking is not a rush — it's a mindful and enjoyable process.</p>
+
+    <button class="reset-btn" id="resetBtn">Start Over</button>
+  </div>
+
+  <script src="cooking.js"></script>
+</body>
+</html>

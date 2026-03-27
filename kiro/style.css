@@ -1,0 +1,158 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  font-family: 'Segoe UI', sans-serif;
+  padding: 1rem;
+}
+
+.container {
+  background: #fff;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.sun { font-size: 2.5rem; }
+
+h1 {
+  font-size: 1.5rem;
+  color: #333;
+  margin: 0.25rem 0;
+}
+
+.date {
+  color: #999;
+  font-size: 0.875rem;
+}
+
+/* Progress */
+.progress-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 10px;
+  background: #f0f0f0;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #f7971e, #ffd200);
+  border-radius: 99px;
+  transition: width 0.4s ease;
+}
+
+.progress-label {
+  font-size: 0.8rem;
+  color: #888;
+  white-space: nowrap;
+}
+
+/* Habits */
+.habits {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.habit-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: #fafafa;
+  border: 2px solid #f0f0f0;
+  transition: border-color 0.2s, background 0.2s;
+  cursor: pointer;
+}
+
+.habit-item.done {
+  background: #fff8ec;
+  border-color: #ffd200;
+}
+
+.habit-item.done .habit-name {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.check-btn {
+  font-size: 1.75rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  line-height: 1;
+  transition: transform 0.15s;
+  padding: 0;
+}
+
+.check-btn:hover { transform: scale(1.2); }
+
+.habit-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.habit-name {
+  font-weight: 600;
+  color: #333;
+  font-size: 1rem;
+}
+
+.habit-desc {
+  font-size: 0.8rem;
+  color: #999;
+  margin-top: 0.1rem;
+}
+
+/* Complete message */
+.complete-msg {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #f7971e;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  background: #fff8ec;
+  display: none;
+  margin-bottom: 1rem;
+}
+
+.complete-msg.visible { display: block; }
+
+/* Reset */
+.reset-btn {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.75rem;
+  background: #f0f0f0;
+  color: #888;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.reset-btn:hover { background: #e0e0e0; }

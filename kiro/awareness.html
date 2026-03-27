@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Women's Safety Awareness</title>
+  <link rel="stylesheet" href="awareness.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <span class="icon">💜</span>
+      <h1>Awareness Prompts</h1>
+      <p class="subtitle">Reflect. Discuss. Act.</p>
+    </div>
+
+    <div class="prompt-card active" id="promptCard">
+      <p class="prompt-text" id="promptText"></p>
+      <span class="prompt-count" id="promptCount"></span>
+    </div>
+
+    <div class="nav">
+      <button class="nav-btn" id="prevBtn" aria-label="Previous prompt">&#8592; Prev</button>
+      <div class="dots" id="dots"></div>
+      <button class="nav-btn" id="nextBtn" aria-label="Next prompt">Next &#8594;</button>
+    </div>
+
+    <div class="share-section">
+      <p class="share-label">Share this prompt</p>
+      <button class="copy-btn" id="copyBtn">📋 Copy to Clipboard</button>
+      <span class="copy-confirm" id="copyConfirm">Copied!</span>
+    </div>
+  </div>
+
+  <script src="awareness.js"></script>
+</body>
+</html>

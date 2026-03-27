@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morning Energy Check</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <span class="sun">🌅</span>
+      <h1>Morning Energy Check</h1>
+      <p class="date" id="date"></p>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <span class="progress-label" id="progressLabel">0 / 3 done</span>
+    </div>
+
+    <ul class="habits" id="habitList">
+      <li class="habit-item" data-id="water">
+        <button class="check-btn" aria-label="Mark drink water as done">💧</button>
+        <div class="habit-info">
+          <span class="habit-name">Drink Water</span>
+          <span class="habit-desc">Start with a full glass of water</span>
+        </div>
+      </li>
+      <li class="habit-item" data-id="stretch">
+        <button class="check-btn" aria-label="Mark stretching as done">🧘</button>
+        <div class="habit-info">
+          <span class="habit-name">Stretch</span>
+          <span class="habit-desc">A few minutes of light stretching</span>
+        </div>
+      </li>
+      <li class="habit-item" data-id="breathe">
+        <button class="check-btn" aria-label="Mark calm breathing as done">🌬️</button>
+        <div class="habit-info">
+          <span class="habit-name">Calm Breathing</span>
+          <span class="habit-desc">Take a few deep, mindful breaths</span>
+        </div>
+      </li>
+    </ul>
+
+    <div class="complete-msg" id="completeMsg">
+      🎉 Great start to your day!
+    </div>
+
+    <button class="reset-btn" id="resetBtn">Reset for Today</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
